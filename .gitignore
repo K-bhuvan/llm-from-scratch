@@ -1,0 +1,41 @@
+# Python cache/build
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+
+# Training outputs and local datasets
+data/
+artifacts/
+runs/
+logs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Notebook and editor noise
+.ipynb_checkpoints/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+docs/notes/
+requirements-lock.txt

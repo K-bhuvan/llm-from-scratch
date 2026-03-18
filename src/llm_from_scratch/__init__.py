@@ -1,0 +1,1 @@
+"""Learning-first local LLM training project."""

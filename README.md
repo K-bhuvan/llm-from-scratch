@@ -38,6 +38,8 @@ By the end you will have trained a ~124M parameter decoder-only transformer end-
 
 1. Create and activate a Python 3.10+ environment (conda or venv).
 2. Install dependencies from `pyproject.toml` in editable mode (recommended for all users):
+3. Host OS: Windows with WSL2 (Ubuntu)
+4. GPU: NVIDIA RTX 5060 Ti(16 GB Blackwell arch)
 
 ```bash
 pip install -e .
